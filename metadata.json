@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Editor",
+  "description": "Upload a photo and use text prompts to edit it with the power of Gemini (using the gemini-2.5-flash-image 'nano banana' model).",
+  "requestFramePermissions": []
+}
